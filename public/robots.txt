@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+
+Sitemap: https://portfolio-abdalla-zaid.vercel.app/sitemap.xml
