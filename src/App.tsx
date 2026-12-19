@@ -27,6 +27,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { ErrorBoundary } from '@/components/error-boundary';
+import { CrispChat, CRISP_WEBSITE_ID, openCrispChat } from '@/components/CrispChat';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { featuredProjects, otherProjects, projectCategories, projects, type Project, type ProjectCategory } from '@/data/projects';
@@ -551,6 +552,11 @@ function Home() {
               ))}
             </Reveal>
             <Reveal className="contact-links delay-1">
+              {CRISP_WEBSITE_ID && (
+                <button className="contact-link" type="button" onClick={() => openCrispChat()} data-testid="button-live-chat">
+                  <Terminal size={18} /> Start a live chat with me <span>LIVE CHAT</span>
+                </button>
+              )}
               <a className="contact-link" href={`mailto:${personal.email}`} data-testid="link-email"><Mail size={18} /> {personal.email} <span>EMAIL</span></a>
               <button className="contact-link" type="button" onClick={copyEmail} data-testid="button-copy-email"><Code2 size={18} /> {copied ? 'Copied to clipboard' : 'Copy email address'} <span>{copied ? 'DONE' : 'COPY'}</span></button>
               <a className="contact-link" href="https://github.com/AbdullahZaid-ggg" target="_blank" rel="noreferrer" data-testid="link-github"><Github size={18} /> github.com/AbdullahZaid-ggg <span>GITHUB</span></a>
@@ -593,6 +599,7 @@ function App() {
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
           <Router />
         </WouterRouter>
+        <CrispChat />
         <Toaster />
       </TooltipProvider>
     </QueryClientProvider>
