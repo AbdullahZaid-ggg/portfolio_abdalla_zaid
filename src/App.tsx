@@ -194,7 +194,16 @@ function Home() {
 
         <section id="about" className="section">
           <div className="container-wide about-layout">
-            <Reveal className="about-number">01</Reveal>
+            <Reveal className="about-left">
+              <div className="about-number">01</div>
+              <figure className="editorial-photo-card">
+                <img src="/desk-workspace.jpg" alt="Late-night Linux, ESP32, and speedcube desk setup" loading="lazy" />
+                <figcaption className="editorial-photo-caption">
+                  <span>Linux · ESP32 · Mechanical Keys</span>
+                  <span>~/workspace</span>
+                </figcaption>
+              </figure>
+            </Reveal>
             <Reveal className="about-copy delay-1">
               <div className="eyebrow">The person behind the code</div>
               <h2 className="section-heading">Curious all the way <em>down.</em></h2>
@@ -262,9 +271,18 @@ function Home() {
                   </div>
                 </Reveal>
               </div>
-              <Reveal className="skill-note delay-2">
-                <strong>How I choose a tool</strong>
-                The stack follows the problem. React and Vite when a product needs speed and clarity. C and C++ when understanding memory, state, and the operating system is the point. Linux and Git are the ground everything runs on.
+              <Reveal className="delay-2">
+                <div className="skill-note">
+                  <strong>How I choose a tool</strong>
+                  The stack follows the problem. React and Vite when a product needs speed and clarity. C and C++ when understanding memory, state, and the operating system is the point. Linux and Git are the ground everything runs on.
+                </div>
+                <figure className="editorial-photo-card">
+                  <img src="/speedcube-craft.jpg" alt="Matte 3x3 speedcube, engineering notebook, and ESP32 hardware" loading="lazy" />
+                  <figcaption className="editorial-photo-caption">
+                    <span>Algorithms · Craft · Speedcubing</span>
+                    <span>WCA 2022ZEED01</span>
+                  </figcaption>
+                </figure>
               </Reveal>
             </div>
           </div>
