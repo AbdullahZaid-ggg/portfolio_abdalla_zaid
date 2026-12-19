@@ -68,10 +68,10 @@ export type Testimonial = {
 export const personal = {
   name: 'Abdallah Ibrahim Zaid',
   shortName: 'Abdallah Zaid',
-  headline: 'Full-Stack Developer & Software Engineering Student at Technion',
+  headline: 'Software Engineering Student at the Technion — Low-Level Systems Programming',
   tagline:
     'I build elegant, accessible digital experiences. Passionate about mathematics, problem-solving, Linux, and speedcubing.',
-  bio: "I'm a Full-Stack developer passionate about building web applications and solving complex programming problems. I'm currently a student at the Technion — Israel Institute of Technology, majoring in Computer Science with a focus on Software Engineering. I have a strong technical background in Physics and Electronics. I specialize in Linux environments and thrive on mental challenges and fast execution — whether in code or speedcubing competitions. I completed the Masar program (PreTech) and am currently taking Dr. Angela Yu's Full-Stack Web Development Bootcamp on Udemy.",
+  bio: "I'm a first-year B.Sc. Computer Science student (Software Engineering track) at the Technion — Israel Institute of Technology, focused on low-level systems programming. I build web applications and terminal systems, with a strong technical background in Physics and Electronics, and I specialize in Linux environments. I founded and lead the Technion Linux Community, a student peer community for Linux enthusiasts among CS and engineering students. I completed the Masar program (PreTech) and am currently taking Dr. Angela Yu's Full-Stack Web Development Bootcamp on Udemy.",
   avatar: '/avatar.jpeg',
   resumeUrl: '/HAAT_CV.pdf',
   location: 'Kfar Qari, Israel',
@@ -111,13 +111,23 @@ export const operatingSystems: OperatingSystem[] = [
 
 export const experience: Experience[] = [
   {
+    role: 'Founder & Lead, Technion Linux Community',
+    company: 'Technion — Israel Institute of Technology',
+    location: 'WhatsApp community',
+    period: '2026 — Present',
+    highlights: [
+      'Founded a student-led peer community for Linux enthusiasts among CS and engineering students, starting in my freshman year',
+      'Facilitate technical discussions, open-source troubleshooting, and knowledge sharing',
+    ],
+  },
+  {
     role: 'Full-Stack Developer (Trainee)',
     company: 'Masar Program (PreTech)',
     location: 'Remote',
     period: '2025 — 2026',
     highlights: [
-      'Built and shipped Z-Fahm — a full-featured quiz app with React 19 + Vite 8, 98 questions, API integration, PWA support, and history tracking',
-      'Developed Tatawo3 65x — a volunteer platform serving 48+ centers with interactive maps, search/filter, and an Arabic RTL interface',
+      'Built and shipped Z-Fahm — a full-featured quiz app with React 19 + Vite 8: 12 categories, 98 local questions plus Open Trivia Database API questions, streaks, history tracking, and PWA support',
+      'Developed Tatawo3 65x — a bilingual Arabic/Hebrew volunteer platform connecting volunteers with 48+ centers in the Wadi Ara region, with a Leaflet + OpenStreetMap interactive map, search/filter, bookmarks, and an events page',
       'Currently taking Dr. Angela Yu\u2019s Full-Stack Web Development Bootcamp on Udemy',
       'Worked extensively in Linux environments (Arch, Debian, Ubuntu, Fedora, and more)',
     ],
@@ -128,9 +138,11 @@ export const education: Education[] = [
   {
     degree: 'B.Sc. Computer Science — Software Engineering',
     school: 'Technion — Israel Institute of Technology',
-    period: 'Current',
+    period: '2026 — 2030',
     highlights: [
-      'Currently pursuing a B.Sc. in Computer Science with a focus on Software Engineering',
+      'First-year B.Sc. Computer Science student (Software Engineering track), focused on low-level systems programming',
+      "Current coursework: Introduction to Computer Science m', Introduction to Set Theory and Automata, Linear Algebra a m', Calculus 1 m'",
+      'Founder & Lead, Technion Linux Community — student peer community for Linux discussion, open-source troubleshooting, and knowledge sharing',
     ],
   },
   {
@@ -145,7 +157,7 @@ export const education: Education[] = [
   {
     degree: 'High School Diploma — Intensive Track',
     school: 'Atid Al-Nahda High School',
-    period: 'Graduated',
+    period: '2022 — 2025',
     highlights: [
       'Specialized in Electronics, Physics, Computer Science, and Mathematics',
     ],
@@ -240,7 +252,7 @@ export const interests: Interest[] = [
   {
     title: 'Speedcubing',
     description:
-      'Registered official competitor in the World Cube Association (WCA). Compete in 3x3, 2x2, and One-Handed events. Passionate about algorithmic thinking and finger tricks.',
+      'Registered official competitor in the World Cube Association (WCA), competing in 3x3, 2x2, and One-Handed events. Currently averaging 12–13 seconds in 3x3, training toward 10–11 seconds and a return to official competitions.',
   },
 ];
 
@@ -321,14 +333,10 @@ export const certifications: Certification[] = [
 ];
 
 export const coursework = [
-  'Discrete Mathematics',
-  'Data Structures',
-  'Algorithms',
-  'Operating Systems',
-  'Computer Architecture',
-  'Linear Algebra',
-  'Physics',
-  'Electronics',
+  "Introduction to Computer Science m'",
+  'Introduction to Set Theory and Automata',
+  "Linear Algebra a m'",
+  "Calculus 1 m'",
 ];
 
 export const achievements: Achievement[] = [
@@ -336,7 +344,7 @@ export const achievements: Achievement[] = [
     title: 'Registered WCA Speedcubing Competitor',
     period: 'Ongoing',
     description:
-      'Official competitor in the World Cube Association — competing in 3x3, 2x2, and One-Handed events.',
+      'Official competitor in the World Cube Association — competing in 3x3, 2x2, and One-Handed events. Currently averaging 12–13 seconds in 3x3, aiming for 10–11 seconds and a return to official competitions.',
   },
   {
     title: 'Graduated Masar Program (PreTech)',
